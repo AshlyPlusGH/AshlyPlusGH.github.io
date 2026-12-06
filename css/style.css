@@ -12,8 +12,17 @@ header {
     text-align: center;
 }
 
+div.horizontalgap {
+    float: left;
+    overflow: hidden;
+    height: 1px;
+    width: 0px;
+}
+
 .center-heading {
-    text-align: center;
+    display: flex;
+    justify-content: space-between; /* Centers the group horizontally */
+    align-items: center;     /* Vertically aligns items of different heights */
 }
 
 nav a {
@@ -26,117 +35,192 @@ nav a:hover {
     text-decoration: underline;
 }
 
-main {
-    padding: 40px;
+.cropped {
+    width: 200px;
+    height: 150px;
+    overflow: hidden;
 }
 
-.timeline {
-    position: relative;
-    margin: 40px auto;
-    padding: 20px 0;
-    width: 80%;
-    max-width: 800px;
-}
+/* TIMELINE CODE */
+    .timeline {
+        position: relative;
+        margin: 40px auto;
+        padding: 20px 0;
+        width: 80%;
+        max-width: 800px;
+    }
 
-.timeline-scrollbox {
-    height: 500px;
-    overflow-y: scroll;
+    .timeline-scrollbox {
+        height: 500px;
+        overflow-y: scroll;
 
-    /* Hide scrollbar for Chrome, Edge, Safari */
-    scrollbar-width: none;        /* Firefox */
-    -ms-overflow-style: none;     /* IE/Edge */
-}
+        /* Hide scrollbar for Chrome, Edge, Safari */
+        scrollbar-width: none;        /* Firefox */
+        -ms-overflow-style: none;     /* IE/Edge */
+    }
 
-.timeline-scrollbox::-webkit-scrollbar {
-    display: none;                /* Chrome/Safari */
-}
+    .timeline-scrollbox::-webkit-scrollbar {
+        display: none;                /* Chrome/Safari */
+    }
 
-.timeline::before {
-    content: "";
-    position: absolute;
-    left: 50%;
-    top: 0;
-    width: 4px;
-    height: 100%;
-    background: #444;
-    transform: translateX(-50%);
-}
-
-.timeline-item {
-    position: relative;
-    width: 50%;
-    padding: 20px 40px;
-    box-sizing: border-box;
-}
-
-.timeline-item:nth-child(odd) {
-    left: 0;
-    text-align: right;
-}
-
-.timeline-item:nth-child(even) {
-    left: 50%;
-}
-
-.timeline-item::before {
-    content: "";
-    position: absolute;
-    top: 30px;
-    width: 20px;
-    height: 20px;
-    background: #0af;
-    border-radius: 50%;
-    border: 3px solid #111;
-    z-index: 10;
-}
-
-.timeline-item:nth-child(odd)::before {
-    right: -10px;
-}
-
-.timeline-item:nth-child(even)::before {
-    left: -10px;
-}
-
-.timeline-date {
-    font-size: 1.1rem;
-    font-weight: bold;
-    color: #0af;
-    margin-bottom: 5px;
-}
-
-.timeline-content {
-    background: #222;
-    padding: 15px 20px;
-    border-radius: 8px;
-    border-left: 3px solid #0af;
-}
-
-.timeline-content h2 {
-    margin: 0 0 10px;
-    color: #fff;
-}
-
-.timeline-content p {
-    margin: 0;
-    color: #ccc;
-}
-
-/* Mobile layout */
-@media (max-width: 700px) {
     .timeline::before {
-        left: 20px;
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 0;
+        width: 4px;
+        height: 100%;
+        background: #444;
+        transform: translateX(-50%);
     }
 
     .timeline-item {
-        width: 100%;
-        padding-left: 60px;
-        padding-right: 20px;
-        text-align: left !important;
-        left: 0 !important;
+        position: relative;
+        width: 50%;
+        padding: 20px 40px;
+        box-sizing: border-box;
+    }
+
+    .timeline-item:nth-child(odd) {
+        left: 0;
+        text-align: right;
+    }
+
+    .timeline-item:nth-child(even) {
+        left: 50%;
     }
 
     .timeline-item::before {
-        left: 20px;
+        content: "";
+        position: absolute;
+        top: 30px;
+        width: 20px;
+        height: 20px;
+        background: #0af;
+        border-radius: 50%;
+        border: 3px solid #111;
+        z-index: 10;
     }
+
+    .timeline-item:nth-child(odd)::before {
+        right: -10px;
+    }
+
+    .timeline-item:nth-child(even)::before {
+        left: -10px;
+    }
+
+    .timeline-date {
+        font-size: 1.1rem;
+        font-weight: bold;
+        color: #0af;
+        margin-bottom: 5px;
+    }
+
+    .timeline-content {
+        background: #222;
+        padding: 15px 20px;
+        border-radius: 8px;
+        border-left: 3px solid #0af;
+    }
+
+    .timeline-content h2 {
+        margin: 0 0 10px;
+        color: #fff;
+    }
+
+    .timeline-content p {
+        margin: 0;
+        color: #ccc;
+    }
+
+    /* Mobile layout */
+    @media (max-width: 700px) {
+        .timeline::before {
+            left: 20px;
+        }
+
+        .timeline-item {
+            width: 100%;
+            padding-left: 60px;
+            padding-right: 20px;
+            text-align: left !important;
+            left: 0 !important;
+        }
+
+        .timeline-item::before {
+            left: 20px;
+        }
+    }
+
+/* Full-width stacked container */
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
 }
+
+    /* Full-bleed project row */
+    .project-banner {
+    position: relative;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    padding: 4rem 2rem;
+    box-sizing: border-box;
+    }
+
+    /* Focal Video */
+    .project-media video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+    }
+
+    /* Text & Link Area */
+    .project-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    }
+
+    .project-title {
+    margin: 0 0 1rem;
+    font-size: 2rem;
+    }
+
+    .project-description {
+    margin: 0 0 1.75rem;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #e2e8f0;
+    }
+
+    .project-link {
+    padding: 0.75rem 1.5rem;
+    background-color: #3b82f6;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .project-link:hover {
+    background-color: #2563eb;
+    transform: translateY(-2px);
+    }
+
+    /* Responsive adjustments for tablets and phones */
+    @media (max-width: 768px) {
+    .project-banner {
+        padding: 3rem 1.25rem;
+    }
+
+    .project-title {
+        font-size: 1.5rem;
+    }
+    }

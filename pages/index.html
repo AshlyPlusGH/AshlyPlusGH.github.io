@@ -2,48 +2,72 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <title>Ash - Portfolio</title>
-        <link rel="stylesheet" href="css/style.css">
+        <title>Ash+ Portfolio</title>
+        <link rel="stylesheet" href="../css/style.css">
     </head>
 
     <body>
-        <header>
-        <h1>Ash - Developer Portfolio</h1>
+        <header class="center-heading" style="gap: 100px;">
+            <img src="../images/Profile.png" alt="Site logo" width="auto" height="90" overflow="hidden">
+            <h1> <b>Ash Williams</b> - <small>Games Design Student</small> </h1>
+            <a href="index.html"> Home </a>
+            <a href="projects.html"> Projects </a>
+            <a href="https://www.linkedin.com/in/ashplus" target="_blank" rel="noopener"> LinkedIn </a>
+            <a href="https://www.ash.williams.jsplus@outlook.com" target="_blank" rel="noopener"> Contact Me: ash.williams.jsplus@outlook.com </a>
         </header>
 
-        <main>
-            <h2>AshPlus.dev</h2>
-                <img src="images/Profile.png" alt="Site logo" width="auto" height="108">
-                <p>INTRODUCTION.</p>
-                <p>Contact me at:</p>
-                <p> ash.williams.jsplus@outlook.com</p>
+        <main style="margin: 5%;">
+            <div style="display: flex; justify-content: center;">
+                <iframe 
+                    width="1000" 
+                    height="520" 
+                    src="https://www.youtube.com/embed/Xy6yVxLPhJ4?si=C0_dX-dwURIL9dvk" 
+                    title="Introduction" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    allowfullscreen
+                >
+                </iframe>
+            </div>
 
-            <h3>Who Am I</h3>
-                <p>Write your bio here who you are, what you build, what drives you.</p>
+            <p> Hire me please :3 </p>
+
+            <br>
+
+            <p> Shadowhulk Track 1 - Hello World </p>
+            <audio id="audioPlayer" controls>
+                <source src="../music/Track 1 - Hello_World.wav" type="audio/wav">
+                Your browser does not support the audio element.
+            </audio>
+                <script>
+                    const audio = document.getElementById("audioPlayer");
+                    audio.volume = 0.2;
+                </script>
+
 
             <h3>My Skills</h3>
                 <ul>
                     <li>Game Design</li>
                     <li>Unity Development</li>
+                    <li>Agile Framework</li>
+                    <li>Git-based Source Control</li>
                     <li>C# Programming</li>
                     <li>C++ Programming</li>
                     <li>Python</li>
                     <li>Music Production</li>
                     <li>Multiplayer Systems Design and Implementation</li>
-                    <li>Modding (Experienced with Stellaris, NEBULOUS: Fleet Command)</li>
+                    <li>Modding (Stellaris, NEBULOUS: Fleet Command)</li>
                     <li>2D Art</li>
                     <li>2D Animation</li>
                     <li>3D Art [Blender]</li>
                     <li>3D Biped Rigging</li>
                 </ul>
 
-            <h3>My Work</h3>
-                <p>Showcase your major projects, screenshots, descriptions, etc.</p>
             
-            <h2 class="center-heading">Timeline of Development</h2>
+            <!--<h2 class="center-heading">Timeline of Development</h2>
             <div class="timeline-scrollbox">
                 <div class="timeline">
-
                     <div class="timeline-item">
                         <div class="timeline-date">2026-202X(Ongoing)</div>
                         <div class="timeline-content">
@@ -183,14 +207,17 @@
 
                 </div>
             </div>
+            -->
 
             <h2>Project Links</h2>
                 <ul>
+                    <li><a href="https://snapsworth-studios.itch.io/sleeping-with-the-fishes" target="_blank" rel="noopener">Sleeping with the Fishes</a></li>
+                    <li><a href="https://neirinrafferty.itch.io/the-venetian-devil" target="_blank" rel="noopener">The Venetian Devil</a></li>
+                    <!--
                     <li><a href="https://github.com/AshlyPlusGH/Fukash">Fukash II</a></li>
                     <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3715894710">Nebulous Map</a></li>
-                    <li><a href="https://snapsworth-studios.itch.io/sleeping-with-the-fishes">Sleeping with the Fishes</a></li>
                     <li><a href="https://ashplusyt.itch.io/my-eldritch-girlfriend">My Eldritch Girlfriend Demo</a></li>
-                    <li><a href="https://neirinrafferty.itch.io/the-venetian-devil">The Venetian Devil</a></li>
+                    -->
                 </ul>
         </main>
     </body>
