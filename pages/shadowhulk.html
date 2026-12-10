@@ -6,24 +6,85 @@
         <link rel="stylesheet" href="../css/style.css">
     </head>
     <body>
-        <header class="center-heading" style="gap: 100px;">
+        <header class="center-heading" style="gap: 2%;">
             <img src="../images/Profile.png" alt="Site logo" width="auto" height="90" overflow="hidden" style="border-radius: 30px;">
-            <h1> <b>Ash Williams</b> - <small>Games Design Student</small> </h1>
+            <h1> <b>Ash Williams</b> <br> <small> Student Games Designer </small> </h1>
+            <br>
             <a href="../index.html" style="color: white"> Home </a>
             <a href="../pages/projects.html" style="color: white"> Projects </a>
             <a href="../pages/shadowhulk.html" style="color: white"> The Shadowhulk Project </a>
             <a href="https://www.linkedin.com/in/ashplus" target="_blank" rel="noopener" style="color: white"> LinkedIn </a>
-            <a href="https://www.ash.williams.jsplus@outlook.com" target="_blank" rel="noopener" style="color: white"> Contact Me: ash.williams.jsplus@outlook.com </a>
+            <a href="https://www.ash.williams.jsplus@outlook.com" target="_blank" rel="noopener" style="color: white"> Contact Me: ash.williams.jsplus@outlook.com 07450 062429 </a>
         </header>
 
         <main>
             <section class="projects-grid">
 
                 <article class="project-card"> <!-- 10/12/2026 State of Shadowhulk II -->
+                    <div class="project-media">
+                        <video autoplay loop muted playsinline poster="../images/video-fallback.png">
+                            <source src="../video/ShadowhulkDev10122026/ShadowhulkIIMenuTraversal.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+
+                    <div class="project-content">
+                        <h3 class="project-title">Shadowhulk II Development - Entry 10/12/2026</h3>
+                        <pre class="project-description">
+    Project about to be posted to GAM370 for marking!                        
+    <!--I worked on:                
+        + Dialogue System
+            -Using scriptable objects to represent individual npcs and voicelines makes it easy for writers and designers to make small tweaks
+             also useful to allow for programmers to make tools that can change all instances of dialogue at once.               
+        + Quest System
+            -Creating a working system to allow the player to turn in specific fish for other rewards and integrating this into my existing 
+             dialogue system. Taught me the importance of creating easily accessible tools for non-technical roles such as writers, to allow them
+             to access built tools as fluidly as can be done.
+        + Ohm Boss Fight
+            -This was a controller as well as a custom animator making use of splitting the sprite into segments and using code to
+             have those segments follow each other. This created some very snake-like movement.               
+        + NPC Behaviour
+            -A simple script to keep track of the day number and what npcs should be present on what days. Defaults to all present on days not
+             accounted for.               
+        + Stylized Water Shader
+            -Working within Unity Shader Graph to make a simple shader for the cenote inside of the cave. See below:
+
+    Group: University Team under the name Snapsworth Studios
+                            
+    Platforms: PC
+
+    Engine and tools: Unity
+                            
+    Status: Completed, Live on Itch.io
+    
+    Water Shader with Foam at intersections with other meshes:
+    <img src="..\images\SwtF\WaterShader.png" width="auto" height="300px"> -->
+                        </pre>
+                        <a href="https://github.com/AshlyPlusGH/Cascade.git" class="project-link" target="_blank" rel="noopener">
+                            View Project &rarr;
+                        </a>
+                    </div>
                     
-                </article>>    
+                </article>
                 
-            </section>>    
-        </main>>    
+            </section>
+            
+            <div style="display: flex; justify-content: space-evenly">
+                <h2>Project Links</h2> <!-- align center -->
+            </div>
+            <div style="display: flex; justify-content: space-evenly">
+                <a href="https://snapsworth-studios.itch.io/sleeping-with-the-fishes" target="_blank" rel="noopener" style="color: white">Sleeping with the Fishes</a>
+                <a href="https://neirinrafferty.itch.io/the-venetian-devil" target="_blank" rel="noopener" style="color: white">The Venetian Devil</a>
+                <!--
+                <li><a href="https://github.com/AshlyPlusGH/Fukash">Fukash II</a></li>
+                <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3715894710">Nebulous Map</a></li>
+                <li><a href="https://ashplusyt.itch.io/my-eldritch-girlfriend">My Eldritch Girlfriend Demo</a></li>
+                -->
+            </div>
+            <br>
+            <br>
+            <br>
+        </main>
+        <p style="text-align: center"> This Website was made from scratch with HTML and CSS and hosted via Github Pages! </p>>
     </body>
 </html>
