@@ -8,16 +8,18 @@
 
     <body>
         <header class="center-heading" style="gap: 100px;">
-            <img src="../images/Profile.png" alt="Site logo" width="auto" height="90" overflow="hidden">
+            <img src="../images/Profile.png" alt="Site logo" width="auto" height="90" overflow="hidden" style="border-radius: 30px;">
             <h1> <b>Ash Williams</b> - <small>Games Design Student</small> </h1>
             <a href="../index.html" style="color: white"> Home </a>
-            <a href="pages/projects.html" style="color: white"> Projects </a>
+            <a href="../pages/projects.html" style="color: white"> Projects </a>
+            <a href="../pages/shadowhulk.html" style="color: white"> The Shadowhulk Project </a>
             <a href="https://www.linkedin.com/in/ashplus" target="_blank" rel="noopener" style="color: white"> LinkedIn </a>
             <a href="https://www.ash.williams.jsplus@outlook.com" target="_blank" rel="noopener" style="color: white"> Contact Me: ash.williams.jsplus@outlook.com </a>
         </header>
 
         <main>
             <section class="projects-grid">
+                
                 <article class="project-card"> <!-- style="background-image" -->
                     <div class="project-media">
                         <video autoplay loop muted playsinline poster="../images/video-fallback.png">
@@ -35,22 +37,23 @@
                             
     I worked on:                
         + Dialogue System
-            -
+            -Using scriptable objects to represent individual npcs and voicelines makes it easy for writers and designers to make small tweaks
+             also useful to allow for programmers to make tools that can change all instances of dialogue at once.               
         + Quest System
             -Creating a working system to allow the player to turn in specific fish for other rewards and integrating this into my existing 
              dialogue system. Taught me the importance of creating easily accessible tools for non-technical roles such as writers, to allow them
              to access built tools as fluidly as can be done.
         + Ohm Boss Fight
-            -
+            -This was a controller as well as a custom animator making use of splitting the sprite into segments and using code to
+             have those segments follow each other. This created some very snake-like movement.               
         + NPC Behaviour
-            -
+            -A simple script to keep track of the day number and what npcs should be present on what days. Defaults to all present on days not
+             accounted for.               
         + Stylized Water Shader
-            -
-        + Various other miscellaneous systems
-            -
+            -Working within Unity Shader Graph to make a simple shader for the cenote inside of the cave. See below:
 
     Group: University Team under the name Snapsworth Studios
-
+                            
     Platforms: PC
 
     Engine and tools: Unity
